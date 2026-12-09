@@ -13,7 +13,7 @@ source 'https://github.com/sdk-banuba/banuba-sdk-podspecs.git'
 
 prepare_react_native_project!
 
-ENV['RCT_NEW_ARCH_ENABLED'] = "0"
+ENV['RCT_NEW_ARCH_ENABLED'] = "1"
 
 linkage = ENV['USE_FRAMEWORKS']
 if linkage != nil
