@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "react": "19.2.0",
-    "react-native": "0.83.0",
+    "react-native": "0.83.10",
     "react-native-image-picker": "^8.2.0"
   },
   "devDependencies": {
@@ -20,9 +20,9 @@
     "@react-native-community/cli": "^20.0.0",
     "@react-native-community/cli-platform-android": "20.0.0",
     "@react-native-community/cli-platform-ios": "20.0.0",
-    "@react-native/babel-preset": "0.83.0",
-    "@react-native/metro-config": "0.83.0",
-    "@react-native/typescript-config": "0.83.0",
+    "@react-native/babel-preset": "0.83.10",
+    "@react-native/metro-config": "0.83.10",
+    "@react-native/typescript-config": "0.83.10",
     "@types/react": "^19.2.0",
     "react-native-builder-bob": "0.39.0"
   },
