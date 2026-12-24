@@ -61,6 +61,10 @@ Set Banuba license token [within the app](example/src/App.tsx#L8)
 2. Open **Signing & Capabilities** tab in Target settings and select your Development Team.
 3. Run ```npm run ios``` in Terminal to launch the sample on a device or launch the app in IDE i.e. XCode, Intellij, VC, etc.
 
+## Requirements
+
+The plugin works with the React Native New Architecture through the interop layer.
+
 ## Dependencies
 |              | Version |
 |--------------|:-------:|
