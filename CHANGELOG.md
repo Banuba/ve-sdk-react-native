@@ -83,3 +83,22 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 - Supports Video Editor SDK 1.55.0
+
+## [0.58.0] - 2026-12-04
+
+### Added
+- Supports Video Editor SDK 1.55.1 (Android) and 1.55.2 (iOS)
+
+## [0.59.0] - 2026-12-11
+
+### Added
+- Supports Video Editor SDK 1.55.2 (Android) and 1.55.3 (iOS)
+
+## [0.60.0] - 2026-12-28
+
+### Added
+- Supports Video Editor SDK 1.55.3 (Android and iOS)
+
+### Fixed
+- Android: crash in the Speed tool in minified (R8) release builds
+- Android: JUnit and MockK are no longer added to the app runtime dependencies
